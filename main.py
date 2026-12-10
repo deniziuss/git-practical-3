@@ -1,4 +1,5 @@
-def greet():
-    print("Hello, welcome to the project!")
+def greet(name):
+    print("Hello, " + name + "!")
 
-greet()
+name = input("Enter your name: ")
+greet(name)
